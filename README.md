@@ -83,4 +83,5 @@ GitHub Issues（约定见 [docs/agents/issue-tracker.md](docs/agents/issue-track
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+Apache License 2.0，见 [LICENSE](LICENSE)。
+
